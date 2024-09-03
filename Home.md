@@ -648,10 +648,13 @@ href="file:///C:/Users/Andri/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Smart Link"/>
  </w:LatentStyles>
+</style>
 </xml><![endif]-->
-<style>
+
+
 <!--
  /* Font Definitions */
+<style>
  @font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;
@@ -1052,8 +1055,9 @@ ol
 	{margin-bottom:0cm;}
 ul
 	{margin-bottom:0cm;}
--->
 </style>
+-->
+
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
@@ -1113,9 +1117,6 @@ word-wrap:break-word'>
 <p class=MsoTitle><span lang=DE style='mso-ansi-language:DE'>Eigene Website<o:p></o:p></span></p>
 
 <p class=MsoNormal><span lang=DE style='mso-ansi-language:DE'><o:p>&nbsp;</o:p></span></p>
-
-<w:Sdt SdtDocPart="t" DocPartType="Table of Contents" DocPartUnique="t"
- ID="-1678419684">
  <p class=MsoTocHeading><span lang=DE style='mso-ansi-language:DE'>Inhalt</span><o:p></o:p><span
  lang=DE style='font-size:12.0pt;line-height:107%;mso-ascii-font-family:Aptos;
  mso-ascii-theme-font:minor-latin;mso-fareast-font-family:Aptos;mso-fareast-theme-font:
