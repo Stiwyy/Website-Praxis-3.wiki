@@ -1,4 +1,4 @@
-![](https://github.com/Stiwyy/Pictures/blob/main/Screenshot%202024-08-27%20085833.png)<h1>Eigene Website</h1>
+<h1>Eigene Website</h1>
 
 
 <h2>Inhalt</h2>
@@ -112,56 +112,6 @@ mso-bidi-theme-font:major-latin;mso-ansi-language:DE'><span style='mso-list:
 Ignore'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><![endif]><span
 lang=DE style='mso-ansi-language:DE'>Site-Planung</span></a><span lang=DE
 style='mso-ansi-language:DE'><o:p></o:p></span></h1>
-
-<p class=MsoNormal><span lang=DE style='mso-ansi-language:DE;mso-no-proof:yes'><!--[if gte vml 1]><v:shapetype
- id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t"
- path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
- <v:stroke joinstyle="miter"/>
- <v:formulas>
-  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
-  <v:f eqn="sum @0 1 0"/>
-  <v:f eqn="sum 0 0 @1"/>
-  <v:f eqn="prod @2 1 2"/>
-  <v:f eqn="prod @3 21600 pixelWidth"/>
-  <v:f eqn="prod @3 21600 pixelHeight"/>
-  <v:f eqn="sum @0 0 1"/>
-  <v:f eqn="prod @6 1 2"/>
-  <v:f eqn="prod @7 21600 pixelWidth"/>
-  <v:f eqn="sum @8 21600 0"/>
-  <v:f eqn="prod @7 21600 pixelHeight"/>
-  <v:f eqn="sum @10 21600 0"/>
- </v:formulas>
- <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
- <o:lock v:ext="edit" aspectratio="t"/>
-</v:shapetype><v:shape id="_x0000_i1027" type="#_x0000_t75" alt="Ein Bild, das Text, Screenshot, Diagramm, Schrift enthält.&#10;&#10;Automatisch generierte Beschreibung"
- style='width:196.8pt;height:319.8pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/Andri/AppData/Local/Temp/msohtmlclip1/01/clip_image001.png"
-  o:title="Ein Bild, das Text, Screenshot, Diagramm, Schrift enthält"/>
-</v:shape><![endif]--><![if !vml]><img width=262 height=426
-src="file:///C:/Users/Andri/AppData/Local/Temp/msohtmlclip1/01/clip_image002.png"
-alt="Ein Bild, das Text, Screenshot, Diagramm, Schrift enthält.&#10;&#10;Automatisch generierte Beschreibung"
-v:shapes="_x0000_i1027"><![endif]></span><span lang=DE style='mso-ansi-language:
-DE'><o:p></o:p></span></p>
-
-<p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
- id="_x0000_i1026" type="#_x0000_t75" alt="Ein Bild, das Text, Screenshot, Diagramm, Schrift enthält.&#10;&#10;Automatisch generierte Beschreibung"
- style='width:278.4pt;height:301.2pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/Andri/AppData/Local/Temp/msohtmlclip1/01/clip_image003.png"
-  o:title="Ein Bild, das Text, Screenshot, Diagramm, Schrift enthält"/>
-</v:shape><![endif]--><![if !vml]><img width=371 height=402
-src="file:///C:/Users/Andri/AppData/Local/Temp/msohtmlclip1/01/clip_image004.jpg"
-alt="Ein Bild, das Text, Screenshot, Diagramm, Schrift enthält.&#10;&#10;Automatisch generierte Beschreibung"
-v:shapes="_x0000_i1026"><![endif]><!--[if gte vml 1]><v:shape id="Grafik_x0020_1"
- o:spid="_x0000_i1025" type="#_x0000_t75" alt="Ein Bild, das Text, Screenshot, Diagramm, Rechteck enthält.&#10;&#10;Automatisch generierte Beschreibung"
- style='width:279pt;height:330pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/Andri/AppData/Local/Temp/msohtmlclip1/01/clip_image005.png"
-  o:title="Ein Bild, das Text, Screenshot, Diagramm, Rechteck enthält"/>
-</v:shape><![endif]--><![if !vml]><img width=372 height=440
-src="file:///C:/Users/Andri/AppData/Local/Temp/msohtmlclip1/01/clip_image006.jpg"
-alt="Ein Bild, das Text, Screenshot, Diagramm, Rechteck enthält.&#10;&#10;Automatisch generierte Beschreibung"
-v:shapes="Grafik_x0020_1"><![endif]></span><span lang=DE style='mso-ansi-language:
-DE'><o:p></o:p></span></p>
-
 <span lang=DE style='font-size:12.0pt;line-height:115%;font-family:"Aptos",sans-serif;
 mso-ascii-theme-font:minor-latin;mso-fareast-font-family:Aptos;mso-fareast-theme-font:
 minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
@@ -169,6 +119,10 @@ mso-bidi-theme-font:minor-bidi;mso-ansi-language:DE;mso-fareast-language:EN-US;
 mso-bidi-language:AR-SA'><br clear=all style='mso-special-character:line-break;
 page-break-before:always'>
 </span>
+
+![](https://github.com/Stiwyy/Pictures/blob/main/Screenshot%202024-08-27%20085833.png)
+![](https://github.com/Stiwyy/Pictures/blob/main/Screenshot%202024-08-27%20093052.png)
+![](https://github.com/Stiwyy/Pictures/blob/main/Screenshot%202024-08-27%20093100.png)
 
 <p class=MsoNormal><span lang=DE style='mso-ansi-language:DE'><o:p>&nbsp;</o:p></span></p>
 
