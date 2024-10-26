@@ -12,7 +12,7 @@ Eine strukturierte Übersicht über die einzelnen Projektschritte und Meilenstei
 
 | Datum         | Aufgabe                                | Lektionen     |
 |---------------|---------------------------------------|---------------|
-| 20.08         | Wireframe-Erstellung: Grundgerüst der Website gestalten und erste Layoutideen entwickeln | 4 Lektionen   |
+| 20.08         | Wireframe-Erstellung: erste Layoutideen entwickeln | 4 Lektionen   |
 | 27.08         | Planung für Videoaufnahme | 2 Lektionen   |
 | 27.08-03.09   | Videoaufnahmen: Dreh einzelner Szenen und Trainingseinheiten  | Hausaufgabe   |
 | 03.09         | Arbeit an der Planung | 4 Lektionen   |
