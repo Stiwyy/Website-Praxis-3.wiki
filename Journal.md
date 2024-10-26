@@ -15,8 +15,8 @@ Heute ging es an die Organisation: ein neues Projekt auf GitHub erstellt, in dem
 ## 17.09 - Bildergalerie-Planung geschrieben
 Heute habe ich mich an die Planung der Bildergalerie gesetzt. Die Idee ist, eine Diashow mit den besten Bildern aus dem Video zu machen und ein paar zusätzliche Fotos reinzupacken, die das Spiel und die Stimmung gut einfangen. Das Ganze soll einfach zu bedienen sein, sodass die Leute die Bilder leicht durchklicken können. Ich glaub, das wird ein schöner visueller Part auf der Seite!
 
-## 24.09 - Kleinigkeiten gemacht und Texte ausführlicher geschrieben
-Nicht wirklich viel Produktives heute… Ich habe hauptsächlich alles nochmal durchgeschaut und ein paar Sachen ausführlicher beschrieben. 
+## 24.09 - Backend
+Heute habe ich mit dem Backend für die Website angefangen. Wir bekamen eine Vorlage die jedoch nicht vollständig war. Ich habe diese Heute vervollständigt. Ich muss nur noch die richtigen Objekte instanziieren lassen. Ich weiss jedoch noch nicht was.
 
 ## 22.10 - Planung überarbeitet
 Heute habe ich nochmal die gesamte Planung überarbeitet. Meine Planung entsprach nicht ganz dem Ideal, was der Lehrer von mir wollte. Also habe ich das Feedback einmal angesehen und mir versucht zu merken, was ich noch verbessern muss, damit ich eine gute Bewärtung bekomme.
