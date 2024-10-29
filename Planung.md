@@ -21,11 +21,16 @@ Eine strukturierte Übersicht über die einzelnen Projektschritte und Meilenstei
 | 24.09         | Arbeit an der Planung | 4 Lektionen   |
 | 22.10         | Finalisierung der Planung | Hausaufgabe |
 | 22.10         | Feedback für Planung bekommen und Umsetzen | 4 Lektionen |
-| 5.11          | Das Grundgerüst der Website erstellen | 2 Lektionen |
-| 12,11         | Scheiden des Videos und Bilder extrahieren | Hausaufgaben |
-| 12.11         | Beginn mit der Gestaltung der Startseite |2 Lektionen |
-| 19.11         | Website fertig gestalten | 4 Letkionen |
-
+| 29.10         | Das Grundgerüst der Website erstellen | 4 Lektionen |
+| 5.11          | Fertigstellung des Grundgerüsts | 4 Lektionen|
+| 12.11         | Beginn mit der Gestaltung der Startseite | 4 Lektionen |
+| 19.11         | Schneiden des Video + Extrahieren der Bilder | 4 Letkionen |
+| 26.11         | Gestaltung der Website | 4 Lektionen |
+| 3.12          | Gestaltung der Website | 4 Lektionen |
+| 10.12         | Gestaltung der Website | 4 Lektionen |
+| 17.12         | Gestaltung der Website | 4 Lektionen |
+| 7.1           | Gestaltung der Website fertig | 4 Lektionen |
+| 14.1          | Feinschliff | 4 Lektionen |
 
 ## Site-Planung
 ![Screenshot 1](https://github.com/Stiwyy/Pictures/blob/main/Screenshot%202024-08-27%20085833.png)
