@@ -20,3 +20,19 @@ Heute habe ich mit dem Backend für die Website angefangen. Wir bekamen eine Vor
 
 ## 22.10 - Planung überarbeitet
 Heute habe ich nochmal die gesamte Planung überarbeitet. Meine Planung entsprach nicht ganz dem Ideal, was der Lehrer von mir wollte. Also habe ich das Feedback einmal angesehen und mir versucht zu merken, was ich noch verbessern muss, damit ich eine gute Bewärtung bekomme.
+
+## 29.10 - Grundgerüst
+Ich habe heute das Grundgerüst der Website erstellt. Es hat jetzt jede Seite und jede Komponente die ich habe möchte, für meine Website.
+
+## 5.11 - Anmeldeformular
+Ich hatte noch einige Probleme mit dem Anmeldeformular. Es hat immer einen Fehler ausgespuckt, obwohl die Daten in der Datenbank gespeichert werden. Es daurte den ganzen Tag, bis ich das Problem irgendwie behoben habe.
+
+## 12.11 - Gestaltung
+Heute habe ich Teile meiner Website zu gestalten, wie den Footer, die Navbar und das Anmeldeformular.
+
+## 19.11 - Nichts
+Ich habe mich dazu entschieden von meinem Zeitplan etwas abzuweichen. Ich hatte in einem anderen Fach noch viel zu tun und habe mich dazu entschieden, dass ich daran arbeite und heute nichts für meine Website mache.
+
+## 26.11 - Gestaltung
+Heute habe ich wieder an meiner Gestaltung weiter gearbeitet. Ich habe die Position Seite umgesetzt. Laut meinem Wireframe wollte ich ein Spielfeld haben, dass die verschiedenen Positionen zeigt. Dies war aber schwieriger als gedacht und dauerte eine ganze Weile es umzusetzen. 
+
