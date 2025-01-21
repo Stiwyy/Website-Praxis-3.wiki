@@ -51,7 +51,10 @@ Heute wollte ich die Gallerie machen. Es hat irgendwie nie wirklich gut ausgeseh
 ## 14.1 - Gestaltung
 Heute ist mir aufgefallen, dass es vielleicht doch noch knapp wird um die Website abzuschliessen, da ich das Video komplett vergessen habe. Trotzdem habe ich mich aber um die Gestaltung der Website noch gekümmert.
 
-##20.1 - Finialisierung
+## 20.1 - Finialisierung
 Ich habe das aussehen so abgeschlossen, dass es mir passt. Es fehlt nur noch das Video, ein paar Bilder daraus zu extrahieren und auf die Website als Hintergrundvideo laufen zu lassen. 
+
+## 21.1 - Fertig
+Ich habe das Video noch geschnitten und ein paar Bilder in die Gallerie eingefügt. Ich hatte noch ein paar Probleme mit dem Format und so aber ich habe es trotzdem geschafft.
 
 
