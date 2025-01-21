@@ -36,3 +36,22 @@ Ich habe mich dazu entschieden von meinem Zeitplan etwas abzuweichen. Ich hatte 
 ## 26.11 - Gestaltung
 Heute habe ich wieder an meiner Gestaltung weiter gearbeitet. Ich habe die Position Seite umgesetzt. Laut meinem Wireframe wollte ich ein Spielfeld haben, dass die verschiedenen Positionen zeigt. Dies war aber schwieriger als gedacht und dauerte eine ganze Weile es umzusetzen. 
 
+## 3.12 - Gestaltung
+Heute war die Tipps- und Regelseite an der Reihe. Ich musste ein bisschen abweichen von meiner Planung bei der Tippsseite, weil es nicht so  einfach war und in der Praxis auch nicht gut ausgesehen hätte.
+
+## 10.12 - Lernen
+Kurz vor den Ferien hatte ich noch viel zu tun in beiden Schulen und habe lieber für Prüfungen gelernt als wirklich daran zu arbeiten. Ich dachte, dass ich noch genügend Zeit hätte und es kein Problem ist.
+
+## 17.12 - Lernen
+Dieser Tag war wie letzte Woche. Lernen für die bevorstehenden Prüfungen und auch noch ein bisschen nichts tun und mit meinen Kollegen schwatzen.
+
+## 7.1 - Gestaltung 
+Heute wollte ich die Gallerie machen. Es hat irgendwie nie wirklich gut ausgesehen, also habe ich im Internet recherchierte ich im Internet nach etwas und bin auf https://www.npmjs.com/package/react-image-gallery gestossen. Ein npm Package, dass die Bildergalere schon für mich macht. 
+
+## 14.1 - Gestaltung
+Heute ist mir aufgefallen, dass es vielleicht doch noch knapp wird um die Website abzuschliessen, da ich das Video komplett vergessen habe. Trotzdem habe ich mich aber um die Gestaltung der Website noch gekümmert.
+
+##20.1 - Finialisierung
+Ich habe das aussehen so abgeschlossen, dass es mir passt. Es fehlt nur noch das Video, ein paar Bilder daraus zu extrahieren und auf die Website als Hintergrundvideo laufen zu lassen. 
+
+
